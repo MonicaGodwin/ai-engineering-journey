@@ -23,7 +23,7 @@ class Vector:
         return f"Vector({self.components})"
 
 
-a = Vector([1,2,3])
+a = Vector([4,8,2])
 b = Vector([4,5,6])
 d = a + b 
 c = a.dot(b)
