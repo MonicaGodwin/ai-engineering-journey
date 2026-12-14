@@ -1,5 +1,5 @@
-a = [2, 3]
-b = [4, 5]
+x = [2, 3]
+y = [4, 5]
 
 dot_product = 0
 lenght_a = len(a)
