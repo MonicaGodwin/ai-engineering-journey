@@ -1,12 +1,12 @@
 import math
 
-a = [2, 4]
-b = [4, 8]
+matrix_a = [2, 4]
+matrix_b = [4, 8]
 
-dot_product = (a[0] * b[0]) + (a[1] * b[1])
+dot_product = (matrix_a[0] * matrix_b[0]) + (matrix_a[1] * matrix_b[1])
 
-magnitude_a = math.sqrt(a[0]** 2 + a[1]**2)
-magnitude_b = math.sqrt(b[0]** 2 + b[1]**2)
+magnitude_a = math.sqrt(matrix_a[0]** 2 + matrix_a[1]**2)
+magnitude_b = math.sqrt(matrix_b[0]** 2 + matrix_b[1]**2)
 
 magnitude_calculation = magnitude_a * magnitude_b
 
