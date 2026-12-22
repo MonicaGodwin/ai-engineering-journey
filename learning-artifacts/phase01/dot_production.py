@@ -1,7 +1,7 @@
 import math
 
-matrix_a = [2, 4]
-matrix_b = [4, 8]
+matrix_a = [5, 2]
+matrix_b = [8, 8]
 
 dot_product = (matrix_a[0] * matrix_b[0]) + (matrix_a[1] * matrix_b[1])
 
