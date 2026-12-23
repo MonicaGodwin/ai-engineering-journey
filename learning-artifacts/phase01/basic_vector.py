@@ -10,14 +10,14 @@
 
 import math
 
-a = [2, 4]
-b = [4, 8]
+mat_a = [2, 4]
+mat_b = [4, 8]
 
-# magnitude_a = a[0]**0.5 + a[1]**0.5
-# magnitude_b = b[0]**0.5 + b[1]**0.5
+# magnitude_a = mat_a[0]**0.5 + mat_a[1]**0.5
+# magnitude_b = mat_b[0]**0.5 + mat_b[1]**0.5
 
-magnitude_a = math.sqrt(a[0]) + math.sqrt(a[1])
-magnitude_b = math.sqrt(b[0]) + math.sqrt(b[1])
+mag_a = math.sqrt(mat_a[0]) + math.sqrt(mat_a[1])
+mag_b = math.sqrt(mat_b[0]) + math.sqrt(mat_b[1])
 
-print(magnitude_a)
-print(magnitude_b)
+print(mag_a)
+print(mag_b)
